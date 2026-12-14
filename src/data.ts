@@ -7,6 +7,6 @@ export const data = [
     handlers: ['pete plays', 'mary marvs'],
     city: 'charleston',
     state: 'sc',
-    phone: '3213457890',
+    phone: '55555555555',
   },
 ];
